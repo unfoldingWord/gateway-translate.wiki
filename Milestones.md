@@ -2,7 +2,7 @@ gatewayTranslate is intended to allow teams translate their resources,  includin
 
 ---
 ## Phase 1 
-*gatewayTranslate v0.9*
+*gatewayTranslate v0.9-1.0*
 
 The goal of phase 1 is to allow drafting and editing scripture.  The tool should allow users to view their choice of other parallel scriptures at the same time. 
 
@@ -17,6 +17,9 @@ The goal of phase 1 is to allow drafting and editing scripture.  The tool should
   
 - [ ] **Scripture Drafting** (*v.0.9*)
   Users will be able to draft a new book in their target repository  within scripture cards. 
+
+- [ ] **RTL text editing** (*v.1.0*)
+  Users will be able to edit in RTL languages. 
 
 ---
 ## Phase 2
