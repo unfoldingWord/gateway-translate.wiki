@@ -1,0 +1,50 @@
+gatewayTranslate is intended to allow teams translate their resources,  including scripture, based on a comparison of other resources.  It is the tool to replace tC Create with the addition of translating scripture and an alignment tool.
+
+---
+## Phase 1 
+*gatewayTranslate v0.9*
+
+The goal of phase 1 is to allow drafting and editing scripture.  The tool should allow users to view their choice of other parallel scriptures at the same time. 
+
+- [ ] **Scripture Navigation**
+  Users should be able to navigate to whichever books of scripture  are available in the door43 scripture repository. The navigation bar should control what scripture passage is displayed.
+  
+- [ ] **Parallel Scripture viewing** (*v.0.9*)
+  Users will be able to open other scripture resources within  scripture cards that will be stay in sync with other open cards.
+  
+- [ ] **Scripture Editing** (*v.0.9*)
+  Users will be able to make edits to scripture resources within  scripture cards. 
+  
+- [ ] **Scripture Drafting** (*v.0.9*)
+  Users will be able to draft a new book in their target repository  within scripture cards. 
+
+---
+## Phase 2
+*gatewayTranslate v1.x*
+
+The goal of phase 2 is to allow users to draft or edit the alignment of scripture.
+
+- [ ] **Word Alignment** (*v.1.0*)
+  Users will be able to make changes to scripture alignment or begin aligning scripture.
+  
+- [ ] **View Translation Helps**(*v.1.1)
+  Users should be able to open cards of translation helps to view.
+  
+- [ ] **Search and Replace** (*v.1.2*)
+  Users will be able to search and replace words within a scripture card. 
+
+---
+## Phase 3
+*gatewayTranslate 2.0+*
+
+The goal of this phase is to add the ability to translate the helps.
+ 
+- [ ] **Translation of helps** (*v.2.0*)
+  Users will be able to open helps in parallel in order to translate them.
+
+- [ ] **Saved layouts** (*v.2.0*)
+  Users should be able to work within various modes or workspace layouts based on what resources they wish to work with. For instance, working with Translation Notes or scripture and alignment
+
+- [ ] **OBS translation** (*v.2.1*)
+	Users will be able to open parallel OBS files and draft or edit the target. 
+
