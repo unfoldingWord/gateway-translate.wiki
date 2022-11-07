@@ -10,13 +10,13 @@ The goal of phase 1 is to allow drafting and editing scripture.  The tool should
   Users should be able to navigate to whichever books of scripture  are available in the door43 scripture repository. The navigation bar should control what scripture passage is displayed.
   
 - [ ] **Parallel Scripture viewing** (*v.0.9*)
-  Users will be able to open other scripture resources within  scripture cards that will be stay in sync with other open cards.
+  Users will be able to open other scripture resources within scripture cards that will be stay in sync with other open cards.
   
 - [ ] **Scripture Editing** (*v.0.9*)
-  Users will be able to make edits to scripture resources within  scripture cards. 
+  Users will be able to make edits to scripture resources within scripture cards. 
   
 - [ ] **Scripture Drafting** (*v.0.9*)
-  Users will be able to draft a new book in their target repository  within scripture cards. 
+  Users will be able to draft a new book in their target repository within scripture cards. 
 
 - [ ] **RTL text editing** (*v.1.0*)
   Users will be able to edit in RTL languages. 
@@ -27,10 +27,10 @@ The goal of phase 1 is to allow drafting and editing scripture.  The tool should
 
 The goal of phase 2 is to allow users to draft or edit the alignment of scripture.
 
-- [ ] **Word Alignment** (*v.1.0*)
+- [ ] **Word Alignment** (*v.1.1*)
   Users will be able to make changes to scripture alignment or begin aligning scripture.
   
-- [ ] **View Translation Helps**(*v.1.1)
+- [ ] **View Translation Helps**(*v.1.1*)
   Users should be able to open cards of translation helps to view.
   
 - [ ] **Search and Replace** (*v.1.2*)
