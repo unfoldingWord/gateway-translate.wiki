@@ -21,6 +21,9 @@ The goal of phase 1 is to allow drafting and editing scripture.  The tool should
 - [ ] **RTL text editing** (*v.1.0*)
   Users will be able to edit in RTL languages. 
 
+- [ ] **Search and Replace** (*v.1.0*)
+  Users will be able to search and replace words within a Bible book. 
+
 ---
 ## Phase 2
 *gatewayTranslate v1.x*
@@ -34,7 +37,7 @@ The goal of phase 2 is to allow users to draft or edit the alignment of scriptur
   Users should be able to open cards of translation helps to view.
   
 - [ ] **Search and Replace** (*v.1.2*)
-  Users will be able to search and replace words within a Bible book. 
+  Users will be able to search and replace words within multiple books of the Bible. 
 
 ---
 ## Phase 3
