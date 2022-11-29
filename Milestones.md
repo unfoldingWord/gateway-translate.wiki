@@ -34,7 +34,7 @@ The goal of phase 2 is to allow users to draft or edit the alignment of scriptur
   Users should be able to open cards of translation helps to view.
   
 - [ ] **Search and Replace** (*v.1.2*)
-  Users will be able to search and replace words within a scripture card. 
+  Users will be able to search and replace words within a Bible book. 
 
 ---
 ## Phase 3
