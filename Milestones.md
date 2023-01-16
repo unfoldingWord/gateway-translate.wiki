@@ -42,10 +42,11 @@ The goal of phase 2 is to allow users to draft or edit the alignment of scriptur
 ---
 ## Phase 3
 
-The goal of this phase is to provide a offline gatewayTranslate solution 
+The goal of this phase is to provide an offline gatewayTranslate solution *gatewayTranslate 2.0+*
 
-*gatewayTranslate 2.0+*
+- [ ] offline support (*v.2.0*)
 
+---
 ## Phase 4
 
 The goal of this phase is to add the ability to translate the helps.
