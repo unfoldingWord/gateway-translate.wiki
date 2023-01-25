@@ -24,6 +24,9 @@ The goal of phase 1 is to allow drafting and editing scripture.  The tool should
 - [ ] **Search and Replace** (*v.1.0*)
   Users will be able to search and replace words within a Bible book. 
 
+- [ ] **Verse Spans** (*v.1.0*)
+  Users will be able to create spans of verses (\v 2-3). 
+
 ---
 ## Phase 2
 *gatewayTranslate v1.x*
