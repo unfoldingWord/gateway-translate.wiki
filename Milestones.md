@@ -25,7 +25,7 @@ The goal of phase 1 is to allow drafting and editing scripture.  The tool should
   Users will be able to search and replace words within a Bible book. 
 
 - [ ] **Verse Spans** (*v.1.0*)
-  Users will be able to create spans of verses (\v 2-3). 
+  Users can create spans of verses (\v 2-3). 
 
 ---
 ## Phase 2
@@ -35,12 +35,18 @@ The goal of phase 2 is to allow users to draft or edit the alignment of scriptur
 
 - [ ] **Word Alignment** (*v.1.1*)
   Users will be able to make changes to scripture alignment or begin aligning scripture.
+
+- [ ] **Pull down, Push up**
+   Allow users to update from master and merge to master if there are no conflicts.
   
 - [ ] **View Translation Helps**(*v.1.1*)
   Users should be able to open cards of translation helps to view.
   
 - [ ] **Search and Replace** (*v.1.2*)
   Users will be able to search and replace words within multiple books of the Bible. 
+
+- [ ] **Comments and responses**
+  A system for the user to make comments about a verse or line in a resource. The comments would need to persist with the project, be visible to other users, and be resolvable. 
 
 ---
 ## Phase 3
