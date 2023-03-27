@@ -5,9 +5,6 @@ gatewayTranslate is intended to allow teams translate their resources,  includin
 *gatewayTranslate v0.9-1.0*
 
 The goal of phase 1 is to allow drafting and editing scripture.  The tool should allow users to view their choice of other parallel scriptures at the same time. 
-
-- [ ] **Scripture Navigation**
-  Users should be able to navigate to whichever books of scripture  are available in the door43 scripture repository. The navigation bar should control what scripture passage is displayed.
   
 - [ ] **Parallel Scripture viewing** (*v.0.9*)
   Users will be able to open other scripture resources within scripture cards that will be stay in sync with other open cards.
@@ -27,6 +24,8 @@ The goal of phase 1 is to allow drafting and editing scripture.  The tool should
 - [ ] **Verse Spans** (*v.1.0*)
   Users can create spans of verses (\v 2-3). 
 
+- [ ] **Scripture Navigation** (*v.1.0*)
+  Users should be able to navigate to whichever books of scripture are available in the door43 scripture repository. The navigation bar should control what scripture passage is displayed.
 ---
 ## Phase 2
 *gatewayTranslate v1.x*
