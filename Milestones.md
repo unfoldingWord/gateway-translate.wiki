@@ -24,11 +24,15 @@ The goal of phase 1 is to allow drafting and editing scripture.  The tool should
 - [ ] **Scripture Navigation** (*v.1.0*)
   Users should be able to navigate to whichever books of scripture are available in the door43 scripture repository. The navigation bar should control what scripture passage is displayed.
 
+- [ ] **Print Preview/PDF** (*v.1.1*)
+
 ---
 ## Phase 2
 *gatewayTranslate v1.x*
 
 The goal of phase 2 is to allow users to draft or edit the alignment of scripture.
+
+
 - [ ] **Verse Spans** (*v.1.1*)
   Users can create spans of verses (\v 2-3). 
 
