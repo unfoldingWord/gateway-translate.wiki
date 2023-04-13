@@ -22,9 +22,10 @@ The goal of phase 1 is to allow drafting and editing scripture.  The tool should
   Users should be able to navigate to whichever books of scripture are available in the door43 scripture repository. The navigation bar should control what scripture passage is displayed.
 
 - [ ] **Print Preview/PDF** (*v.1.1*)
+  Users should be able to produce a pdf of the scripture text that they are editing. 
 
 - [ ] **Allow users to work as guest** (*v.1.2*)
-Because gT can open local files it isn't necessary to have a login to Door43. Providing this feature will make gT useful to more users.
+  Because gT can open local files it isn't necessary to have a login to Door43. Providing this feature will make gT useful to more users.
 ---
 ## Phase 2
 *gatewayTranslate v1.x*
