@@ -6,14 +6,11 @@ gatewayTranslate is intended to allow teams translate their resources,  includin
 
 The goal of phase 1 is to allow drafting and editing scripture.  The tool should allow users to view their choice of other parallel scriptures at the same time. 
   
-- [ ] **Parallel Scripture viewing** (*v.0.9*)
+- [x] **Parallel Scripture viewing** (*v.0.9*)
   Users will be able to open other scripture resources within scripture cards that will be stay in sync with other open cards.
   
-- [ ] **Scripture Editing** (*v.0.9*)
+- [x] **Scripture Editing** (*v.0.9*)
   Users will be able to make edits to scripture resources within scripture cards. 
-  
-- [ ] **Scripture Drafting** (*v.0.9*)
-  Users will be able to draft a new book in their target repository within scripture cards. 
 
 - [ ] **RTL text editing** (*v.1.0*)
   Users will be able to edit in RTL languages. 
@@ -58,6 +55,9 @@ The goal of phase 2 is to allow users to draft or edit the alignment of scriptur
 
 The goal of this phase is to provide an offline gatewayTranslate solution *gatewayTranslate 2.0+*
 
+- [ ] **Scripture Drafting** (*v.2.0*)
+  Users will be able to draft a new book in their target repository within scripture cards. 
+
 - [ ] offline support (*v.2.0*)
 
 ---
@@ -65,12 +65,12 @@ The goal of this phase is to provide an offline gatewayTranslate solution *gatew
 
 The goal of this phase is to add the ability to translate the helps.
  
-- [ ] **Translation of helps** (*v.2.0*)
+- [ ] **Translation of helps** (*v.2.x*)
   Users will be able to open helps in parallel in order to translate them.
 
-- [ ] **Saved layouts** (*v.2.0*)
+- [ ] **Saved layouts** (*v.2.x*)
   Users should be able to work within various modes or workspace layouts based on what resources they wish to work with. For instance, working with Translation Notes or scripture and alignment
 
-- [ ] **OBS translation** (*v.2.1*)
+- [ ] **OBS translation** (*v.2.x*)
 	Users will be able to open parallel OBS files and draft or edit the target. 
 
