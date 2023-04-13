@@ -26,6 +26,8 @@ The goal of phase 1 is to allow drafting and editing scripture.  The tool should
 
 - [ ] **Print Preview/PDF** (*v.1.1*)
 
+- [ ] **Allow users to work as guest** (*v.1.2*)
+Because gT can open local files it isn't necessary to have a login to Door43. Providing this feature will make gT useful to more users.
 ---
 ## Phase 2
 *gatewayTranslate v1.x*
