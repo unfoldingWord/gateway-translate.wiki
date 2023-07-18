@@ -1,4 +1,4 @@
-gatewayTranslate is intended to allow teams translate their resources,  including scripture, based on a comparison of other resources.  It is the tool to replace tC Create with the addition of translating scripture and an alignment tool.
+gatewayTranslate is intended to allow teams to translate their resources, including scripture, based on a comparison of other resources.  It is the tool to replace tC Create with the addition of translating scripture and an alignment tool.
 
 ---
 ## Phase 1 
