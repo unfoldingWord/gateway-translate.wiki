@@ -12,7 +12,7 @@ The goal of phase 1 is to allow drafting and editing scripture.  The tool should
 - [x] **Scripture Editing** (*v.0.9*)
   Users will be able to make edits to scripture resources within scripture cards. 
 
-- [ ] **Search and Replace** (*v.1.0*)
+- [X] **Search and Replace** (*v.1.0*)
   Users will be able to search and replace words within a Bible book. 
 
 - [ ] **Scripture Navigation** (*v.1.0*)
