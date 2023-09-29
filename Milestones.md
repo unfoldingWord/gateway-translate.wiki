@@ -18,16 +18,19 @@ The goal of phase 1 is to allow drafting and editing scripture.  The tool should
 - [ ] **Scripture Navigation** (*v.1.0*)
   Users should be able to navigate to whichever books of scripture are available in the door43 scripture repository. The navigation bar should control what scripture passage is displayed.
 
-- [ ] **Print Preview/PDF** (*v.1.1*)
+- [ ] **Font support** (*v.1.1*)
+  Users will be able to select from a list of fonts on a per card basis.
+
+- [ ] **Print Preview/PDF** (*v.1.2*)
   Users should be able to produce a pdf of the scripture text that they are editing. 
 
-- [ ] **Pull and Push** (*v.1.1*)
+- [ ] **Pull and Push** (*v.1.3*)
   Allow users to merge their work with the master branch and update their file from master. 
 
-- [ ] **RTL text editing** (*v.1.2*)
+- [ ] **RTL text editing** (*v.1.4*)
   Users will be able to edit in RTL languages. 
 
-- [ ] **Allow users to work as guest** (*v.1.3*)
+- [ ] **Allow users to work as guest** (*v.1.5*)
   Because gT can open local files it isn't necessary to have a login to Door43. The app would not prompt users for a login until necessary. Providing this feature will make gT useful to more users.
 ---
 ## Phase 2
@@ -35,10 +38,10 @@ The goal of phase 1 is to allow drafting and editing scripture.  The tool should
 
 The goal of phase 2 is to allow users to draft or edit the alignment of scripture.
 
-- [ ] **Verse Spans** (*v.1.4*)
+- [ ] **Verse Spans** (*v.1.6*)
   Users can create spans of verses (\v 2-3). 
 
-- [ ] **Word Alignment** (*v.1.5*)
+- [ ] **Word Alignment** (*v.1.7*)
   Users will be able to make changes to scripture alignment or begin aligning scripture.
 
 - [ ] **Pull down, Push up**
