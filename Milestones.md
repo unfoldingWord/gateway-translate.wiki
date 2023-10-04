@@ -24,8 +24,7 @@ The goal of phase 1 is to allow drafting and editing scripture.  The tool should
 - [ ] **Print Preview/PDF** (*v.1.2*)
   Users should be able to produce a pdf of the scripture text that they are editing. 
 
-- [ ] **Pull and Push** (*v.1.3*)
-  Allow users to merge their work with the master branch and update their file from master. 
+- [ ] offline support (*v.1.3*)
 
 - [ ] **RTL text editing** (*v.1.4*)
   Users will be able to edit in RTL languages. 
@@ -59,12 +58,11 @@ The goal of phase 2 is to allow users to draft or edit the alignment of scriptur
 ---
 ## Phase 3
 
-The goal of this phase is to provide an offline gatewayTranslate solution *gatewayTranslate 2.0+*
+The goal of this phase is to provide an initial drafting gatewayTranslate solution *gatewayTranslate 2.0+*
 
 - [ ] **Scripture Drafting** (*v.2.0*)
   Users will be able to draft a new book in their target repository within scripture cards. 
 
-- [ ] offline support (*v.2.0*)
 
 ---
 ## Phase 4
